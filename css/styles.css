@@ -569,7 +569,35 @@ html, body {
 
 /* <--- PASTE THE iOS SAFARI SAFE-AREA BLOCK RIGHT HERE */
 
+/* Tappable front-card contact pills */
+.card-contact-pill {
+  justify-content: space-between;
+  text-decoration: none;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
 
+.card-contact-pill.is-tappable {
+  cursor: pointer;
+}
+
+.card-contact-pill.is-tappable:hover {
+  background: rgba(245, 145, 31, 0.20);
+  border-color: #ffb04c;
+  transform: translateX(3px);
+}
+
+.pill-arrow {
+  color: #ffb04c;
+  font-size: 11px;
+  opacity: 0.8;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.card-contact-pill.is-tappable:hover .pill-arrow {
+  opacity: 1;
+  transform: translate(1px, -1px);
+}
 
 
 

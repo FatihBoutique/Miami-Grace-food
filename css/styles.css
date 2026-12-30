@@ -437,3 +437,73 @@ html, body {
     font-size: 8.5px;
   }
 }
+/* Fit-to-viewport (no-scroll) layout */
+html, body {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.site-header > div {
+  height: 3.25rem; /* 52px */
+}
+
+#accueil {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  padding-top: 3.25rem;
+  padding-bottom: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#accueil > div {
+  gap: clamp(0.45rem, 1.5vh, 1rem);
+}
+
+/* Remove extra Tailwind vertical margins inside hero */
+#accueil > div > div:first-child {
+  margin-bottom: 0 !important;
+}
+#accueil .scene-wrapper > div:nth-child(2),
+#accueil .action-dock-wrap {
+  margin-top: clamp(0.5rem, 1.6vh, 1rem) !important;
+}
+#footer-hint {
+  margin-top: clamp(0.35rem, 1.2vh, 0.75rem) !important;
+  font-size: 10px;
+  line-height: 1.3;
+}
+
+/* Scale card by both width and available screen height */
+.card-3d-outer {
+  max-width: min(500px, 56vh);
+}
+
+/* Slightly tighter dish thumbnails on shorter screens */
+@media (max-height: 740px) {
+  .plate-thumb > div {
+    width: 3rem !important;
+    height: 3rem !important;
+  }
+  #accueil .font-serif-display.italic {
+    font-size: 0.95rem;
+  }
+}
+
+/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
+@media (max-height: 540px) {
+  html, body {
+    height: auto;
+    min-height: 100dvh;
+    overflow-y: auto;
+  }
+  #accueil {
+    height: auto;
+    min-height: 100dvh;
+    padding-top: 4rem;
+    padding-bottom: 1.5rem;
+  }
+}

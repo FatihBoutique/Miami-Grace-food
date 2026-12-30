@@ -407,9 +407,12 @@ html, body {
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 /* Seamless logo blending on deep burgundy */
+/* Seamless logo blending on deep burgundy */
 .mg-logo-img {
   filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
-  /* Pill contact capsules on front card face */
+}
+
+/* Pill contact capsules on front card face */
 .card-contact-pill {
   display: flex;
   align-items: center;
@@ -433,5 +436,4 @@ html, body {
     padding: 4.5px 9px;
     font-size: 8.5px;
   }
-}
 }

@@ -1,5 +1,5 @@
 /* Service Worker — Miami Grace Food (v1) */
-const CACHE_NAME = 'miami-grace-food-v6';
+const CACHE_NAME = 'miami-grace-food-v7';
 
 const CORE_ASSETS = [
   './',

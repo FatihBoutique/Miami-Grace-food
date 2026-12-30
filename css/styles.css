@@ -15,6 +15,7 @@ html, body {
   padding: 0;
   min-height: 100vh;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #240207;
   background: radial-gradient(circle at 50% 28%, var(--bg-mid) 0%, var(--bg-deep) 74%);
   color: var(--cream);
   overflow-x: hidden;
@@ -24,7 +25,7 @@ html, body {
   font-family: 'Playfair Display', Georgia, serif;
 }
 
-/* Fixed Parallax Photo Backdrop (Buffet kept as requested) */
+/* Fixed Parallax Photo Backdrop */
 #scene-photo-wrap {
   position: fixed;
   inset: -3%;
@@ -64,6 +65,7 @@ html, body {
   left: 0;
   right: 0;
   z-index: 40;
+  padding-top: env(safe-area-inset-top);
   transition: background 0.25s ease, border-color 0.25s ease, backdrop-filter 0.25s ease;
 }
 
@@ -407,7 +409,6 @@ html, body {
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 /* Seamless logo blending on deep burgundy */
-/* Seamless logo blending on deep burgundy */
 .mg-logo-img {
   filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
 }
@@ -416,6 +417,7 @@ html, body {
 .card-contact-pill {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 8px;
   min-width: 0;
   padding: 6px 12px;
@@ -425,154 +427,10 @@ html, body {
   color: #fff8f2;
   font-size: 10.5px;
   line-height: 1.25;
+  text-decoration: none;
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   box-shadow: inset 0 1px 0 rgba(255, 224, 178, 0.10);
-}
-
-@media (max-width: 440px) {
-  .card-contact-pill {
-    gap: 6px;
-    padding: 4.5px 9px;
-    font-size: 8.5px;
-  }
-}
-/* Fit-to-viewport (no-scroll) layout */
-html, body {
-  height: 100vh;
-  height: 100dvh;
-  overflow: hidden;
-}
-
-.site-header > div {
-  height: 3.25rem; /* 52px */
-}
-
-#accueil {
-  height: 100vh;
-  height: 100dvh;
-  min-height: 0;
-  padding-top: 3.25rem;
-  padding-bottom: 0.75rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-#accueil > div {
-  gap: clamp(0.45rem, 1.5vh, 1rem);
-}
-
-/* Remove extra Tailwind vertical margins inside hero */
-#accueil > div > div:first-child {
-  margin-bottom: 0 !important;
-}
-#accueil .scene-wrapper > div:nth-child(2),
-#accueil .action-dock-wrap {
-  margin-top: clamp(0.5rem, 1.6vh, 1rem) !important;
-}
-#footer-hint {
-  margin-top: clamp(0.35rem, 1.2vh, 0.75rem) !important;
-  font-size: 10px;
-  line-height: 1.3;
-}
-
-/* Scale card by both width and available screen height */
-.card-3d-outer {
-  max-width: min(500px, 56vh);
-}
-
-/* Slightly tighter dish thumbnails on shorter screens */
-@media (max-height: 740px) {
-  .plate-thumb > div {
-    width: 3rem !important;
-    height: 3rem !important;
-  }
-  #accueil .font-serif-display.italic {
-    font-size: 0.95rem;
-  }
-}
-
-/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
-@media (max-height: 540px) {
-  html, body {
-    height: auto;
-    min-height: 100dvh;
-    overflow-y: auto;
-  }
-  #accueil {
-    height: auto;
-    min-height: 100dvh;
-    padding-top: 4rem;
-    padding-bottom: 1.5rem;
-  }
-}
-/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
-@media (max-height: 540px) {
-  html, body {
-    height: auto;
-    min-height: 100dvh;
-    overflow-y: auto;
-  }
-  #accueil {
-    height: auto;
-    min-height: 100dvh;
-    padding-top: 4rem;
-    padding-bottom: 1.5rem;
-  }
-}
-
-/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
-@media (max-height: 540px) {
-  html, body {
-    height: auto;
-    min-height: 100dvh;
-    overflow-y: auto;
-  }
-  #accueil {
-    height: auto;
-    min-height: 100dvh;
-    padding-top: 4rem;
-    padding-bottom: 1.5rem;
-  }
-}
-
-/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
-@media (max-height: 540px) {
-  html, body {
-    height: auto;
-    min-height: 100dvh;
-    overflow-y: auto;
-  }
-  #accueil {
-    height: auto;
-    min-height: 100dvh;
-    padding-top: 4rem;
-    padding-bottom: 1.5rem;
-  }
-}
-
-/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
-@media (max-height: 540px) {
-  html, body {
-    height: auto;
-    min-height: 100dvh;
-    overflow-y: auto;
-  }
-  #accueil {
-    height: auto;
-    min-height: 100dvh;
-    padding-top: 4rem;
-    padding-bottom: 1.5rem;
-  }
-}
-
-/* <--- PASTE THE iOS SAFARI SAFE-AREA BLOCK RIGHT HERE */
-
-/* Tappable front-card contact pills */
-.card-contact-pill {
-  justify-content: space-between;
-  text-decoration: none;
   transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
@@ -599,12 +457,79 @@ html, body {
   transform: translate(1px, -1px);
 }
 
+@media (max-width: 440px) {
+  .card-contact-pill {
+    gap: 6px;
+    padding: 4.5px 9px;
+    font-size: 8.5px;
+  }
+}
 
+/* Fit-to-viewport (no-scroll) layout + iOS Safari safe areas */
+html, body {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background-color: #240207;
+}
 
+.site-header > div {
+  height: 3.25rem;
+}
 
+#accueil {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  padding-top: calc(3.25rem + env(safe-area-inset-top));
+  padding-bottom: calc(0.75rem + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
 
+#accueil > div {
+  gap: clamp(0.45rem, 1.5vh, 1rem);
+}
 
+#accueil > div > div:first-child {
+  margin-bottom: 0 !important;
+}
+#accueil .scene-wrapper > div:nth-child(2),
+#accueil .action-dock-wrap {
+  margin-top: clamp(0.5rem, 1.6vh, 1rem) !important;
+}
+#footer-hint {
+  margin-top: clamp(0.35rem, 1.2vh, 0.75rem) !important;
+  font-size: 10px;
+  line-height: 1.3;
+}
 
+.card-3d-outer {
+  max-width: min(500px, 56vh);
+}
 
+@media (max-height: 740px) {
+  .plate-thumb > div {
+    width: 3rem !important;
+    height: 3rem !important;
+  }
+  #accueil .font-serif-display.italic {
+    font-size: 0.95rem;
+  }
+}
 
-
+/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
+@media (max-height: 540px) {
+  html, body {
+    height: auto;
+    min-height: 100dvh;
+    overflow-y: auto;
+  }
+  #accueil {
+    height: auto;
+    min-height: 100dvh;
+    padding-top: calc(4rem + env(safe-area-inset-top));
+    padding-bottom: calc(1.5rem + env(safe-area-inset-bottom));
+  }
+}

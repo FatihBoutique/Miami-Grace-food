@@ -507,3 +507,76 @@ html, body {
     padding-bottom: 1.5rem;
   }
 }
+/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
+@media (max-height: 540px) {
+  html, body {
+    height: auto;
+    min-height: 100dvh;
+    overflow-y: auto;
+  }
+  #accueil {
+    height: auto;
+    min-height: 100dvh;
+    padding-top: 4rem;
+    padding-bottom: 1.5rem;
+  }
+}
+
+/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
+@media (max-height: 540px) {
+  html, body {
+    height: auto;
+    min-height: 100dvh;
+    overflow-y: auto;
+  }
+  #accueil {
+    height: auto;
+    min-height: 100dvh;
+    padding-top: 4rem;
+    padding-bottom: 1.5rem;
+  }
+}
+
+/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
+@media (max-height: 540px) {
+  html, body {
+    height: auto;
+    min-height: 100dvh;
+    overflow-y: auto;
+  }
+  #accueil {
+    height: auto;
+    min-height: 100dvh;
+    padding-top: 4rem;
+    padding-bottom: 1.5rem;
+  }
+}
+
+/* Safety fallback: allow scrolling only on very short screens (e.g. rotated phone) */
+@media (max-height: 540px) {
+  html, body {
+    height: auto;
+    min-height: 100dvh;
+    overflow-y: auto;
+  }
+  #accueil {
+    height: auto;
+    min-height: 100dvh;
+    padding-top: 4rem;
+    padding-bottom: 1.5rem;
+  }
+}
+
+/* <--- PASTE THE iOS SAFARI SAFE-AREA BLOCK RIGHT HERE */
+
+
+
+
+
+
+
+
+
+
+
+

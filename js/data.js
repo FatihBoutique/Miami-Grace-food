@@ -5,7 +5,8 @@ const BRAND = {
   waDigits: '243820552764',
   address: 'Limete - Kingabwa, Incal N7, Kinshasa',
   email: 'mgfood@googlegroups.com',
-  slogan: 'Mangez pour être toujours en bonne santé'
+  slogan: 'Mangez pour être toujours en bonne santé',
+  siteUrl: 'https://fatihboutique.github.io/Miami-Grace-food/'
 };
 
 const I18N = {

@@ -2,13 +2,12 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#240207" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>Miami Grace Food — Traiteur &amp; Gastronomie Saine à Kinshasa</title>
   <meta name="description" content="Miami Grace Food : traiteur événementiel, buffets, cocktails, chef à domicile et livraison à Kinshasa. Mangez pour être toujours en bonne santé." />
-  <meta name="theme-color" content="#240207" />
 
   <!-- Favicons -->
   <link rel="icon" href="./favicon.ico" sizes="any" />
@@ -17,7 +16,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
   <link rel="manifest" href="./manifest.webmanifest" />
 
-<link rel="canonical" href="https://fatihboutique.github.io/Miami-Grace-food/" />
+  <link rel="canonical" href="https://fatihboutique.github.io/Miami-Grace-food/" />
 
   <!-- Open Graph / WhatsApp / Facebook Preview -->
   <meta property="og:type" content="website" />
@@ -49,7 +48,7 @@
 </head>
 <body class="relative antialiased">
 
-  <!-- Fixed Parallax Background Photo (Buffet kept as requested) -->
+  <!-- Fixed Parallax Background Photo -->
   <div id="scene-photo-wrap" aria-hidden="true">
     <img id="scene-img-buffet" class="scene-photo-layer" src="assets/buffet_room.jpg" alt="" />
   </div>
@@ -58,7 +57,7 @@
   <!-- Hidden logo image source for QR canvas rendering -->
   <img id="qr-logo-source" src="assets/logo_miami.png" alt="" class="hidden" />
 
-  <!-- STICKY NAVIGATION BAR (Logo only on the left — no text after logo) -->
+  <!-- STICKY NAVIGATION BAR -->
   <header id="site-header" class="site-header">
     <div class="w-full max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
       <div class="flex items-center shrink-0" aria-label="Miami Grace Food">
@@ -88,8 +87,19 @@
             <div id="card-outer" class="card-3d-outer" role="button" tabindex="0" aria-label="Retourner la carte Miami Grace Food">
               <div id="card-flip-inner" class="card-flip-inner">
 
-              <!-- RECTO (FRONT) — Pill Contact Chips -->
-                <div class="space-y-2 sm:space-y-2.5 depth-2">
+                <!-- RECTO (FRONT) — Pill Contact Chips -->
+                <div class="card-face card-face-front">
+                  <img class="card-bg-img" src="assets/card_front_bg.jpg" alt="" />
+                  <div class="card-pattern-overlay" aria-hidden="true"></div>
+                  <div class="card-glare" id="glare-front"></div>
+
+                  <div class="absolute inset-y-0 right-0 w-[56%] flex flex-col justify-center px-3.5 sm:px-6 py-4 depth-1">
+                    <div class="mb-3 sm:mb-4">
+                      <h1 class="font-serif-display text-lg sm:text-[22px] font-bold text-[#f5911f] leading-tight">Miami Grace Food</h1>
+                      <p id="card-front-role" class="text-[8.5px] sm:text-[10px] uppercase tracking-[0.16em] text-amber-100/85 mt-1">Traiteur &amp; Chef</p>
+                    </div>
+
+                    <div class="space-y-2 sm:space-y-2.5 depth-2">
                       <!-- Tappable Phone Pill -->
                       <a href="tel:+243820552764" onclick="event.stopPropagation()" class="card-contact-pill is-tappable">
                         <span class="flex items-center gap-2 min-w-0">
@@ -124,7 +134,9 @@
                         </span>
                       </div>
                     </div>
-                
+                  </div>
+                </div>
+
                 <!-- VERSO (BACK) — Logo & Services -->
                 <div class="card-face card-face-back">
                   <img class="card-bg-img" src="assets/card_back_bg.jpg" alt="" />
@@ -155,7 +167,7 @@
             <div id="plate-strip" class="grid grid-cols-4 gap-3 sm:gap-4 w-full px-1"></div>
           </div>
 
-          <!-- Action Dock (WhatsApp highlight & live dot REMOVED) -->
+          <!-- Action Dock -->
           <div class="mt-6 action-dock-wrap">
             <div class="dock-ornament left" aria-hidden="true">
               <span class="dock-ornament-line"></span>
@@ -248,7 +260,7 @@
     </div>
   </div>
 
-  <!-- QR CODE MODAL (With centered Miami Grace Food Logo) -->
+  <!-- QR CODE MODAL -->
   <div id="qr-backdrop" class="modal-backdrop fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
     <div class="modal-sheet w-full max-w-sm rounded-3xl glass-panel p-5 sm:p-6 shadow-2xl flex flex-col items-center gap-4">
       <div class="w-full flex items-center justify-between">
@@ -265,7 +277,7 @@
 
       <div class="w-full space-y-1.5">
         <label id="qr-url-label" for="qr-url-input" class="block text-[11px] text-rose-100/75">Lien de redirection du QR Code</label>
-       <input id="qr-url-input" type="url" class="form-input text-xs" placeholder="https://fatihboutique.github.io/Miami-Grace-food/" />
+        <input id="qr-url-input" type="url" class="form-input text-xs" placeholder="https://fatihboutique.github.io/Miami-Grace-food/" />
       </div>
 
       <div class="w-full flex gap-2">

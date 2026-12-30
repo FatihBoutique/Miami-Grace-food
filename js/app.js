@@ -140,9 +140,9 @@
   }
   
   // QR Code Generator with centered Miami Grace Food Logo
-  function getDefaultQrUrl() {
-    return `https://wa.me/${BRAND.waDigits}`;
-  }
+function getDefaultQrUrl() {
+  return BRAND.siteUrl;
+}
   
   function drawRoundedRect(ctx, x, y, w, h, r) {
     ctx.beginPath();
